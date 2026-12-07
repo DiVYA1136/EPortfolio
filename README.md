@@ -20,7 +20,7 @@ Tailwind CSS v4 is configured in CSS (`src/styles/index.css`, inside `@theme`), 
 ## Project structure
 
 ```
-divya-portfolio/
+EPortfolio/
 ├── public/
 │   ├── Divya_Sree_Gedela_Resume.pdf   # served at /Divya_Sree_Gedela_Resume.pdf for the download buttons
 │   └── favicon.svg
@@ -80,7 +80,7 @@ The repository includes a `vercel.json`, so Vercel needs no manual settings:
 | Build command | `npm run build` |
 | Output directory | `dist` |
 
-**From the Vercel dashboard:** New Project → Import the `DiVYA1136/divya-portfolio` GitHub repository → Deploy. Every push to `main` then redeploys the site automatically.
+**From the Vercel dashboard:** New Project → Import the `DiVYA1136/EPortfolio` GitHub repository → Deploy. Every push to `main` then redeploys the site automatically.
 
 **From the command line:**
 
